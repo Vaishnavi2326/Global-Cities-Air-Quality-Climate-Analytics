@@ -1,7 +1,0 @@
-Hypothesis,Test,Statistic,p-value,Reject H0,Interpretation
-H1: AQI differs across cities,Kruskal-Wallis H / One-Way ANOVA,"H=29418.7, F=1221.1",0.00e+00,True,Strong city-level heterogeneity in AQI distributions.
-H2: AQI varies across months,Kruskal-Wallis H,H=401.3,3.20e-79,True,Significant monthly/seasonal variation in global AQI.
-H3: PM2.5 & AQI are associated,Pearson r / Spearman rho,"r=0.7514, rho=0.9545",0.00e+00,True,Very strong positive association; PM2.5 is a primary AQI driver.
-H4: AQI is associated with wind speed,Spearman rank correlation,rho=-0.3122,0.00e+00,True,Statistically significant association (small-to-moderate practical effect globally).
-H5: AQI differs across years (2023–2025),Kruskal-Wallis H & Kendall tau,"H=24.6, tau=0.303",4.53e-06,True,Inter-annual differences exist; Kendall tau checks monotonic monthly trend.
-H6: High-AQI episode rate varies by region,Chi-Square Independence,chi2=10833.9,0.00e+00,True,High-pollution episode prevalence differs markedly across world regions.
